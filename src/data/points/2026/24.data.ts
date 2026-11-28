@@ -229,4 +229,120 @@ export const pointsData2026_24: IPointEntities = {
       },
     },
   },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Ashley Marie (@Ashley Marie)
+  //  0120. Staryu
+  '46679acb-45a5-4562-9af9-c4fde2b032bb': {
+    data: {
+      id: '46679acb-45a5-4562-9af9-c4fde2b032bb',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-11-27',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '07cd2582-5f57-47b0-a63c-6ddf26af8892',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '3caf5287-84ef-476a-9b3e-9e8a741fe4d3',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Tone (@Tone)
+  //  0120. Staryu
+  '4a5f26fc-98e6-48f6-931d-34428174ec3d': {
+    data: {
+      id: '4a5f26fc-98e6-48f6-931d-34428174ec3d',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-11-28',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '3caf5287-84ef-476a-9b3e-9e8a741fe4d3',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Stephen Decker (@stephen)
+  //  0660. Diggersby
+  '01d193a7-f53f-4f59-8398-146e7070fd8b': {
+    data: {
+      id: '01d193a7-f53f-4f59-8398-146e7070fd8b',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-11-28',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '7acf5596-0ed0-49b3-8241-1daf82694eff',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '4a78a20a-2482-4147-8a05-941b29a54914',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
