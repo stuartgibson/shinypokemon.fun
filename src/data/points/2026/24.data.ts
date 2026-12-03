@@ -345,4 +345,118 @@ export const pointsData2026_24: IPointEntities = {
       },
     },
   },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Philip Starns (@Philip Starns)
+  //  0610. Axew
+  'bb5ec800-9ec5-473d-a38b-935815c94e13': {
+    data: {
+      id: 'bb5ec800-9ec5-473d-a38b-935815c94e13',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-03',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: 'e7e5548f-6d09-421f-8f37-966949fe41b9',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '7d854347-2b2c-48b2-9e9e-3ae1f97fea86',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0498. Tepig
+  '07b31fb8-9c5f-4b4b-a420-007e171c3fdf': {
+    data: {
+      id: '07b31fb8-9c5f-4b4b-a420-007e171c3fdf',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-03',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '6f4622b1-d9c5-41a9-b83b-970743131a7c',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0079. Slowpoke
+  '6c78b804-bbff-45ab-982e-e23ccfc45288': {
+    data: {
+      id: '6c78b804-bbff-45ab-982e-e23ccfc45288',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-03',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '7aeb9b9c-e12f-4729-bad4-708476bf0a5b',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
