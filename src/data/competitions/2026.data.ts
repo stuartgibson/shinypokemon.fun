@@ -24669,6 +24669,7 @@ export const competitionsData2026: { [id: string]: ICompetitionEntity } = {
       type: 'competition',
       id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
       attributes: {
+        allPokemonValid: true,
         description:
           'End of year, any Pokémon counts (usual rules around uniqueness)',
         endDate: '2026-12-19',

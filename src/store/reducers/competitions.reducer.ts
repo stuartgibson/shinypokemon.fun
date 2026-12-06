@@ -16,6 +16,7 @@ export interface ICompetitionEntity extends IJsonApiEntity {
     type: 'competition';
     id: string;
     attributes: {
+      allPokemonValid?: boolean;
       description: string;
       endDate: string;
       isTrophyCompetition?: boolean;
