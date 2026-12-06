@@ -44,19 +44,20 @@
           </a>
         </p>
 
-        <input
-          autocomplete="off"
-          type="text"
-          class="form-control"
-          [placeholder]="allPokemonValid ? 'All Pokémon are valid' : 'Search'"
-          [disabled]="allPokemonValid"
-          (keyup)="filterPokemon($event)" />
-
         @if (allPokemonValid) {
-          <p class="mt-3 mb-0">
+          <p class="mb-0">
             All Pokémon are valid for this competition.
           </p>
-        } @else if (vm().validPokemon.length === 0) {
+        } @else {
+          <input
+            autocomplete="off"
+            type="text"
+            class="form-control"
+            placeholder="Search"
+            (keyup)="filterPokemon($event)" />
+        }
+
+        @if (!allPokemonValid && vm().validPokemon.length === 0) {
           @if (vm().searchQuery.length === 0) {
             <p class="mt-3 mb-0">
               No valid Pokémon for this competition. This <em>probably</em> means you can catch any Pokémon, but check the rules just in case.
