@@ -24676,12 +24676,6 @@ export const competitionsData2026: { [id: string]: ICompetitionEntity } = {
         theme: 'Free For All',
       },
       relationships: {
-        selectedBy: {
-          data: {
-            id: '80cfecae-ef2e-437b-bb94-f0309ee3b3d2',
-            type: 'player',
-          },
-        },
         validPokemon: [],
         year: {
           data: {
