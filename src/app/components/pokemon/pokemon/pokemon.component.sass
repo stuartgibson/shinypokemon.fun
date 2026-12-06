@@ -1,2 +1,15 @@
-.dex-no
-  flex-basis: 4rem
+// Thumbnail, name and links in fixed columns: the name takes the space in
+// between (wrapping if it must), so the links always line up on the right.
+.pokemon-thumbnail
+  flex: 0 0 32px
+  height: 32px
+  background-repeat: no-repeat
+  background-size: contain
+  background-position: center
+
+.pokemon-name
+  flex: 1 1 auto
+  min-width: 0
+
+.pokemon-links
+  flex: 0 0 auto

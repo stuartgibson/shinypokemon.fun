@@ -1,5 +1,6 @@
 import { Component, inject, OnInit, Signal, input } from '@angular/core';
 import { Store } from '@ngrx/store';
+import { LazyBackgroundDirective } from 'src/app/directives/lazy-background.directive';
 import { Point } from 'models/point.model';
 import { Pokemon } from 'models/pokemon.model';
 import { Pokemons } from 'store/reducers';
@@ -10,7 +11,7 @@ import { InlinePlayerComponent } from '../player/inline-player/inline-player.com
     selector: 'sp-point',
     templateUrl: './point.component.html',
     styleUrl: './point.component.sass',
-    imports: [InlinePlayerComponent, InlinePokemonComponent]
+    imports: [InlinePlayerComponent, InlinePokemonComponent, LazyBackgroundDirective]
 })
 export class PointComponent implements OnInit {
   readonly point = input.required<Point>();

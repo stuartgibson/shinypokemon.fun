@@ -6,6 +6,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Store } from '@ngrx/store';
+import { HoldHeightDirective } from 'src/app/directives/hold-height.directive';
 import { CompetitionActions } from 'store/actions/competition.actions';
 import {
   competitionPageViewModel,
@@ -19,7 +20,7 @@ import { CompetitionComponent } from '../competition/competition.component';
   selector: 'sp-competition-page',
   templateUrl: './competition-page.component.html',
   styleUrl: './competition-page.component.sass',
-  imports: [CompetitionComponent, PointComponent, PokemonComponent, RouterLink],
+  imports: [CompetitionComponent, HoldHeightDirective, PointComponent, PokemonComponent, RouterLink],
 })
 export class CompetitionPageComponent {
   private readonly store: Store = inject(Store);

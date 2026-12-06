@@ -1,2 +1,5 @@
 .pokemon-entry
   content-visibility: auto
+  // Height to assume for rows not drawn yet (one line of text), so the list
+  // and page keep a steady height. `auto` remembers each row's real height.
+  contain-intrinsic-block-size: auto 32px

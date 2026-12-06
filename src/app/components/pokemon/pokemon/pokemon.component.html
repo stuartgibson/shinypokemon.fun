@@ -1,9 +1,14 @@
-<div class="d-flex align-items-center">
-  <span>
+<div class="d-flex align-items-center gap-2">
+  <div
+    class="pokemon-thumbnail"
+    aria-hidden="true"
+    [spLazyBackground]="pokemon().artworkAt(32)"></div>
+
+  <span class="pokemon-name">
     {{ pokemon().dexNo}}. {{ pokemon().name }}
   </span>
 
-  <span class="ms-auto d-flex align-items-center gap-1">
+  <span class="pokemon-links d-flex align-items-center gap-1">
     <a
       [href]="pokemon().serebiiLink"
       target="_blank"
