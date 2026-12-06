@@ -6,6 +6,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Store } from '@ngrx/store';
+import { HoldHeightDirective } from 'src/app/directives/hold-height.directive';
 import { TrophyCompetitionActions } from 'store/actions';
 import {
   TrophyCompetitionPageViewModel,
@@ -21,6 +22,7 @@ import { TrophyCompetitionComponent } from '../trophy-competition/trophy-competi
   styleUrl: './trophy-competition-page.component.sass',
   imports: [
     TrophyCompetitionComponent,
+    HoldHeightDirective,
     PointComponent,
     PokemonComponent,
     RouterLink,
