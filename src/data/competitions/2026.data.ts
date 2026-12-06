@@ -24664,4 +24664,33 @@ export const competitionsData2026: { [id: string]: ICompetitionEntity } = {
     },
   },
 
+  '1b0b7565-19cf-4cf5-abd5-91f9e6a36101': {
+    data: {
+      type: 'competition',
+      id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+      attributes: {
+        description:
+          'End of year, any Pokémon counts (usual rules around uniqueness)',
+        endDate: '2026-12-19',
+        startDate: '2026-12-06',
+        theme: 'Free For All',
+      },
+      relationships: {
+        selectedBy: {
+          data: {
+            id: '80cfecae-ef2e-437b-bb94-f0309ee3b3d2',
+            type: 'player',
+          },
+        },
+        validPokemon: [],
+        year: {
+          data: {
+            id: '2026',
+            type: 'year',
+          },
+        },
+      },
+    },
+  },
+
 };
