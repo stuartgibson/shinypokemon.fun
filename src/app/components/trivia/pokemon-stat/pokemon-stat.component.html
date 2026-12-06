@@ -1,6 +1,6 @@
 @if (!!id()) {
   <div class="card">
-    <div class="bg-image" [style.background-image]="pokemon()?.artwork"></div>
+    <div class="bg-image" [style.background-image]="pokemon()?.artworkAt(120)"></div>
     <div class="card-body">
       <div class="d-flex flex-wrap">
         <dl class="d-flex flex-even" style="flex-basis: 15rem">

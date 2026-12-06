@@ -1,6 +1,6 @@
 @if (!!point()) {
   <div class="card">
-    <div class="bg-image" [style.background-image]="pokemon()?.artwork"></div>
+    <div class="bg-image" [style.background-image]="pokemon()?.artworkAt(160)"></div>
     <div class="card-body">
       <div class="d-flex mb-3 gap-1">
         @if (point().firstCatch) {
