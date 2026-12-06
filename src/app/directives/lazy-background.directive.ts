@@ -44,13 +44,13 @@ function getObserver(): IntersectionObserver {
   },
 })
 export class LazyBackgroundDirective implements OnInit, OnDestroy {
-  readonly spLazyBackground = input.required<string>();
+  readonly spLazyBackground = input.required<string | null | undefined>();
 
   private readonly element: Element = inject(ElementRef).nativeElement;
   private readonly visible = signal(false);
 
   protected readonly backgroundImage = computed(() =>
-    this.visible() ? this.spLazyBackground() : null
+    this.visible() ? (this.spLazyBackground() ?? null) : null
   );
 
   ngOnInit(): void {
