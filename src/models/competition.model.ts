@@ -1,6 +1,7 @@
 import { AppModel, IAppModel } from './base.model';
 
 interface ICompetition extends IAppModel {
+  readonly allPokemonValid: boolean;
   readonly description: string;
   readonly endDate: Date;
   readonly selectedByID: string | null;
@@ -12,6 +13,7 @@ interface ICompetition extends IAppModel {
 }
 
 export class Competition extends AppModel implements ICompetition {
+  readonly allPokemonValid: boolean;
   readonly description: string;
   readonly endDate: Date;
   readonly selectedByID: string | null;
@@ -23,6 +25,7 @@ export class Competition extends AppModel implements ICompetition {
 
   constructor(data: any) {
     super(data);
+    this.allPokemonValid = this.attribute('allPokemonValid') || false;
     this.description = this.attribute('description');
     this.endDate = new Date(this.attribute('endDate') + 'T23:59:59');
     this.selectedByID = this.relationshipID('selectedBy');
