@@ -1,4 +1,4 @@
-import { Component, inject, OnInit, Signal, input } from '@angular/core';
+import { Component, inject, OnInit, Signal, input, signal } from '@angular/core';
 import { Store } from '@ngrx/store';
 import { Player } from 'models/player.model';
 import { Players } from 'store/reducers';
@@ -15,7 +15,7 @@ export class InlinePlayerComponent implements OnInit {
 
   private readonly store:Store = inject(Store);
 
-  player!:Signal<Player|null>;
+  player:Signal<Player|null> = signal(null);
 
   ngOnInit():void {
     const id = this.id();
