@@ -15,7 +15,11 @@
 
 
 <div class="mb-3">
-  Theme Chosen by <sp-inline-player [id]="competition().selectedByID"></sp-inline-player>
+  @if (competition().selectedByID) {
+    Theme Chosen by <sp-inline-player [id]="competition().selectedByID"></sp-inline-player>
+  } @else {
+    No one selected this theme
+  }
 </div>
 
 <p class="preserve-lines">
