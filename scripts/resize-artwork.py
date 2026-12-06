@@ -3,7 +3,7 @@
 Generate resized WebP copies of the shiny Pokémon artwork.
 
 The source artwork in src/assets/images/pokemon/shiny-artwork is 512x512 PNG,
-but the site shows it much smaller (about 100-280 CSS pixels). This writes
+but the site shows it much smaller (about 32-280 CSS pixels). This writes
 lossless WebP copies at the sizes in SIZES to
 src/assets/images/pokemon/shiny-artwork-webp/<size>/<name>.webp, and the app
 picks one per screen density with CSS image-set() (see Pokemon.artworkAt).
@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE_DIR = ROOT / 'src/assets/images/pokemon/shiny-artwork'
 OUTPUT_DIR = ROOT / 'src/assets/images/pokemon/shiny-artwork-webp'
 
-SIZES = (128, 256, 384, 512)
+SIZES = (64, 128, 256, 384, 512)
 
 # Lossless WebP, so the only change from the original is the resize. Lossy
 # WebP was tried and smears colour along the artwork's sharp edges. For
