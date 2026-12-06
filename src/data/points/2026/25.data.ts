@@ -1,4 +1,42 @@
 import { IPointEntities } from 'store/reducers';
 
 export const pointsData2026_25: IPointEntities = {
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0771. Pyukumuku
+  'e3641ca6-4995-4179-90d4-1148fa2ee427': {
+    data: {
+      id: 'e3641ca6-4995-4179-90d4-1148fa2ee427',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-06',
+        firstCatch: true,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'ef9ee286-c384-46fe-9d09-597af12cb074',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
