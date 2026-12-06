@@ -5,6 +5,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Store } from '@ngrx/store';
+import { LazyBackgroundDirective } from 'src/app/directives/lazy-background.directive';
 import {
   TrophyCompetitionPageViewModel,
   trophyCompetitionPageViewModel,
@@ -15,7 +16,7 @@ import { TrophyCompetitionComponent } from '../trophy-competition/trophy-competi
   selector: 'sp-trophy-competition-page-infographic',
   templateUrl: './trophy-competition-page-infographic.component.html',
   styleUrl: './trophy-competition-page-infographic.component.sass',
-  imports: [TrophyCompetitionComponent, RouterLink],
+  imports: [TrophyCompetitionComponent, LazyBackgroundDirective, RouterLink],
 })
 export class TrophyCompetitionPageInfographicComponent {
   private readonly store: Store = inject(Store);
