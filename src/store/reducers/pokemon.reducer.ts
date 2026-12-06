@@ -117,7 +117,7 @@ export const Pokemons = createFeature({
         }
 
         const filter = createPokemonFilter(query);
-        const pokemonList: Pokemon[] = competition.validPokemonIDs
+        const pokemonList: Pokemon[] = competitionPokemonIDs(competition, entities)
           .map((id) => new Pokemon(entities[id].data))
           .filter(filter);
 
@@ -138,7 +138,7 @@ export const Pokemons = createFeature({
         }
 
         const filter = createPokemonFilter(query);
-        const pokemonList: Pokemon[] = competition.validPokemonIDs
+        const pokemonList: Pokemon[] = competitionPokemonIDs(competition, entities)
           .map((id) => new Pokemon(entities[id].data))
           .filter(filter);
 
@@ -147,6 +147,17 @@ export const Pokemons = createFeature({
     ),
   }),
 });
+
+const competitionPokemonIDs = (
+  competition: Competition,
+  entities: IPokemonEntities
+): string[] =>
+  competition.allPokemonValid
+    ? Object.keys(entities).filter(
+        // Leave out placeholders such as MissingNo (generation 99)
+        (id) => entities[id].data.attributes.generation !== 99
+      )
+    : competition.validPokemonIDs;
 
 const sortPokemon = (pokemon: Pokemon[]): Pokemon[] =>
   pokemon.sort((a, b) => a.dexNo.localeCompare(b.dexNo));
