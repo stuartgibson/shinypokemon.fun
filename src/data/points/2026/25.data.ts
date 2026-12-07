@@ -115,4 +115,80 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Silent0123 (@Silent0123)
+  //  0090. Shellder
+  '96ccaeef-bc32-4f80-8f47-864e83ed8d3b': {
+    data: {
+      id: '96ccaeef-bc32-4f80-8f47-864e83ed8d3b',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-07',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6703130b-8728-490b-87dc-d66e097583d5',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '2b76c5cb-cf54-438f-be01-ba2dc3a283d9',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Silent0123 (@Silent0123)
+  //  0052. Meowth
+  '06ec778c-b026-4a18-81f5-ebcad5496475': {
+    data: {
+      id: '06ec778c-b026-4a18-81f5-ebcad5496475',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-07',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6703130b-8728-490b-87dc-d66e097583d5',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '9309bac4-a765-4e49-ae57-2dcacd543f20',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
