@@ -77,4 +77,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0187. Hoppip
+  '5a5da1ea-b379-4f58-bc29-f3f9f2a51dc6': {
+    data: {
+      id: '5a5da1ea-b379-4f58-bc29-f3f9f2a51dc6',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-07',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '45458f0f-3118-4b87-a148-bee667717bc2',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
