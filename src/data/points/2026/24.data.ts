@@ -459,4 +459,80 @@ export const pointsData2026_24: IPointEntities = {
       },
     },
   },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Lewis Dobie (@Lewthelegend)
+  //  0690. Skrelp
+  '36b128a2-bb42-4f52-b9ac-df880e70acf2': {
+    data: {
+      id: '36b128a2-bb42-4f52-b9ac-df880e70acf2',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-11-26',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '7d054896-a0ea-4368-bff1-856b6abf8419',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '0b4905b3-bd2f-4714-bbdb-c88474d52b6f',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Double it and give it to the next guy 22 Nov 2026 to 5 Dec 2026
+  //  Lewis Dobie (@Lewthelegend)
+  //  0133. Eevee
+  '8543de6b-cf9d-47af-ad14-448879445c6b': {
+    data: {
+      id: '8543de6b-cf9d-47af-ad14-448879445c6b',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-11-27',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: 'd5bdfed7-ee97-44d8-9d8f-8a653cf92ed3',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '7d054896-a0ea-4368-bff1-856b6abf8419',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'b5ad7979-4d15-453e-b1a0-a4fcf1ba0120',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
