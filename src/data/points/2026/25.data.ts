@@ -191,4 +191,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Philip Starns (@Philip Starns)
+  //  0163. Hoothoot
+  'b93c769b-0514-4db7-a40a-38cb0257ddee': {
+    data: {
+      id: 'b93c769b-0514-4db7-a40a-38cb0257ddee',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-08',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: 'e7e5548f-6d09-421f-8f37-966949fe41b9',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'bad16e91-df23-422a-a31c-085f9ae09365',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
