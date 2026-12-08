@@ -229,4 +229,80 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Stuart (@stuart)
+  //  0155. Cyndaquil
+  'c55177ea-1a07-4c65-bb94-b92a99b7059e': {
+    data: {
+      id: 'c55177ea-1a07-4c65-bb94-b92a99b7059e',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-08',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '80cfecae-ef2e-437b-bb94-f0309ee3b3d2',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'ae25232c-f906-4cbb-b8f9-da3a67345154',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Brandon Hero of Ice (@Brandon Heroice18)
+  //  0165. Ledyba
+  '8fa95981-1863-467d-b631-039f18b4fcee': {
+    data: {
+      id: '8fa95981-1863-467d-b631-039f18b4fcee',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-08',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '1e665730-88cd-4ca3-b03c-961c3a71e749',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '87e6d3f7-97a0-4117-ada9-4dcb9d718b6f',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
