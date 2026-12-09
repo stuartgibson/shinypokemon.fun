@@ -305,4 +305,80 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0725. Litten
+  'aeee43e2-4fad-4fa0-bb7b-2d1feaf42e94': {
+    data: {
+      id: 'aeee43e2-4fad-4fa0-bb7b-2d1feaf42e94',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-09',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '1034a515-8e78-4846-8f20-42fcf9bfca6b',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0352. Kecleon
+  'e1309b6c-5a98-4192-81ed-96af2285c145': {
+    data: {
+      id: 'e1309b6c-5a98-4192-81ed-96af2285c145',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-09',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'ab0ddce9-051f-425c-8685-824e18f96727',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
