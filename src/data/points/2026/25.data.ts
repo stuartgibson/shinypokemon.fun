@@ -381,4 +381,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0973. Flamigo
+  '7136879a-979e-40c3-9309-6a74175dd839': {
+    data: {
+      id: '7136879a-979e-40c3-9309-6a74175dd839',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-10',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'c2443651-d521-4dcd-8539-a00b84a4efaf',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
