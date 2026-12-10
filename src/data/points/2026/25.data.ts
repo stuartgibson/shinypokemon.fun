@@ -419,4 +419,118 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0019. Rattata (Alolan)
+  '38800661-6e48-4fa3-bc44-39228029dea4': {
+    data: {
+      id: '38800661-6e48-4fa3-bc44-39228029dea4',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-10',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '1a636f2b-e354-496d-9ae1-07de7d69ec7e',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Lewis Dobie (@Lewthelegend)
+  //  0771. Pyukumuku
+  '6fa04a1d-2603-4e1f-9d81-5912c90787fb': {
+    data: {
+      id: '6fa04a1d-2603-4e1f-9d81-5912c90787fb',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-10',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '7d054896-a0ea-4368-bff1-856b6abf8419',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'ef9ee286-c384-46fe-9d09-597af12cb074',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Lewis Dobie (@Lewthelegend)
+  //  0131. Lapras
+  'f59350eb-1180-48a8-8931-a6e90a49fe28': {
+    data: {
+      id: 'f59350eb-1180-48a8-8931-a6e90a49fe28',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-10',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '7d054896-a0ea-4368-bff1-856b6abf8419',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'eaf401e1-ddb3-4917-bda3-f7a6b3046ba3',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
