@@ -761,4 +761,118 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0255. Torchic
+  'a99c3dfd-5439-4045-a2cc-ac91e794cb70': {
+    data: {
+      id: 'a99c3dfd-5439-4045-a2cc-ac91e794cb70',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'da4d8b9a-edbc-4521-a783-ce83551a912e',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0255. Torchic
+  '9bce743d-40f6-476a-ae77-a80d64ea9a3f': {
+    data: {
+      id: '9bce743d-40f6-476a-ae77-a80d64ea9a3f',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'da4d8b9a-edbc-4521-a783-ce83551a912e',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0255. Torchic
+  '5f105307-a9a8-426a-ba22-21920c3470f9': {
+    data: {
+      id: '5f105307-a9a8-426a-ba22-21920c3470f9',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'da4d8b9a-edbc-4521-a783-ce83551a912e',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
