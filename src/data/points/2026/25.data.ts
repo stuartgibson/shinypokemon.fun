@@ -723,4 +723,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0396. Starly
+  '1faa2d96-7f77-4a40-939d-26c17aa973f6': {
+    data: {
+      id: '1faa2d96-7f77-4a40-939d-26c17aa973f6',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '782c12a1-fdf5-45a2-81a5-88f8a508f67c',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
