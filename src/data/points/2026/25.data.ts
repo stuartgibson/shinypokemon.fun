@@ -533,4 +533,194 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0722. Rowlet
+  '572a6421-ad6b-48cd-b1db-ec12e4c2dac4': {
+    data: {
+      id: '572a6421-ad6b-48cd-b1db-ec12e4c2dac4',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'b5e001d3-94f1-4b6f-b7b7-d7a9ebb20ee1',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0722. Rowlet
+  '54fdda77-aba0-4774-9252-12556631dffc': {
+    data: {
+      id: '54fdda77-aba0-4774-9252-12556631dffc',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'b5e001d3-94f1-4b6f-b7b7-d7a9ebb20ee1',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0021. Spearow
+  '2a7e6893-b1c5-45a8-adc0-e51d6498a5ca': {
+    data: {
+      id: '2a7e6893-b1c5-45a8-adc0-e51d6498a5ca',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'c60b77ae-8db9-4caf-8ec7-bfa52862f6cd',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0456. Finneon
+  '72396e37-f1f6-4a58-8f10-f928f2c10e86': {
+    data: {
+      id: '72396e37-f1f6-4a58-8f10-f928f2c10e86',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'dae80cde-8a92-4a23-b9fb-9b0218b34b51',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0037. Vulpix (Alolan)
+  'a95acfc4-5878-4a79-b322-2c32110f9ef0': {
+    data: {
+      id: 'a95acfc4-5878-4a79-b322-2c32110f9ef0',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-11',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '85969679-9e0c-459a-a9aa-4b7cbcebedce',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
