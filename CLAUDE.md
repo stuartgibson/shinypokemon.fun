@@ -22,6 +22,8 @@ Search for the pokemon by name in `src/data/pokemon/gen*.data.ts` (and `regional
 
 **Evolution rule:** A pokemon counts for a competition if any of its evolutions appears in the competition's `validPokemon` list. Do not flag this as a problem — if you find a pre-evolution of a listed pokemon, just add the entry. Use the UUID of the pokemon that was actually caught (the pre-evolution), not its evolution.
 
+**Uniqueness rule:** A player may score more than one point for the same pokemon in a competition when the extra catches could be evolved into other valid pokemon (e.g. two Alolan Rattata both count, since one could become Alolan Raticate). Don't flag these as duplicates — add the entry using the UUID of the pokemon actually caught. Only ask if the duplicate couldn't evolve into another valid point.
+
 ## 5. Determine firstCatch
 
 Only one player per competition receives `firstCatch: true` — the first player to score any point in the competition. Check the existing entries in the points data file: if any entry already has `firstCatch: true`, set `firstCatch: false` for the new entry.
