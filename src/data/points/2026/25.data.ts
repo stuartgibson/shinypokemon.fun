@@ -951,4 +951,80 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0767. Wimpod
+  'c18a7bea-f772-42ff-ac1c-b23507b33d40': {
+    data: {
+      id: 'c18a7bea-f772-42ff-ac1c-b23507b33d40',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-14',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '794f527e-ee32-4f4d-8b67-12fd54ec7a7b',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0198. Murkrow
+  '4555ca46-95f2-4722-8e0c-4e80f7d7b84a': {
+    data: {
+      id: '4555ca46-95f2-4722-8e0c-4e80f7d7b84a',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-13',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'b611b2fa-3178-4735-9891-52d9571058bf',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
