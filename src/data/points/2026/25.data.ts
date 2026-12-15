@@ -1103,4 +1103,156 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0309. Electrike
+  'f6d271a6-7302-416d-ab96-129aefd6a509': {
+    data: {
+      id: 'f6d271a6-7302-416d-ab96-129aefd6a509',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'e78d54a8-71cf-4535-ac32-10a0b8abdaad',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0309. Electrike
+  'a7c9a085-9327-4d79-b388-1d29d96957a9': {
+    data: {
+      id: 'a7c9a085-9327-4d79-b388-1d29d96957a9',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'e78d54a8-71cf-4535-ac32-10a0b8abdaad',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0848. Toxel
+  'd1b5614c-1f50-4aee-8af8-295ae201d77e': {
+    data: {
+      id: 'd1b5614c-1f50-4aee-8af8-295ae201d77e',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'fd557cfa-39b0-4fe4-9d39-131beb026c53',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0172. Pichu
+  '760fb05b-6ddc-4fc9-869a-aebe9410400f': {
+    data: {
+      id: '760fb05b-6ddc-4fc9-869a-aebe9410400f',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '8664bc55-da05-4069-9e68-7512901224ac',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
