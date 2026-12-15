@@ -1027,4 +1027,80 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0562. Yamask
+  '2732ac24-de09-4e3e-ac34-559bc854f634': {
+    data: {
+      id: '2732ac24-de09-4e3e-ac34-559bc854f634',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '385c1179-c8d5-40fa-bacf-0fc1dc0093cc',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0562. Yamask
+  '25c1a10d-6b70-4d87-9118-52d36181b0a1': {
+    data: {
+      id: '25c1a10d-6b70-4d87-9118-52d36181b0a1',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-15',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '385c1179-c8d5-40fa-bacf-0fc1dc0093cc',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
