@@ -1711,4 +1711,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Tone (@Tone)
+  //  0069. Bellsprout
+  'e4cbc217-2fa0-4eae-af6e-dc47da3263bc': {
+    data: {
+      id: 'e4cbc217-2fa0-4eae-af6e-dc47da3263bc',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-16',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6b7a4cdb-fd7b-448c-9f03-2b49b4ab3b9d',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'dc8312f8-9340-414d-a8eb-7e9c6016b715',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
