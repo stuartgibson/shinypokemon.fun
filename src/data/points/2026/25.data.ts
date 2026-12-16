@@ -1673,4 +1673,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Silent0123 (@Silent0123)
+  //  0915. Lechonk
+  '180c5e61-8cff-4d7a-88c4-821dda77b495': {
+    data: {
+      id: '180c5e61-8cff-4d7a-88c4-821dda77b495',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-16',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6703130b-8728-490b-87dc-d66e097583d5',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '90a0c67a-ea66-4b05-a603-b1a625e21f64',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
