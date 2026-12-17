@@ -1901,4 +1901,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Stuart (@stuart)
+  //  0019. Rattata
+  '2db8f3af-70aa-4540-ab03-49e107959b5e': {
+    data: {
+      id: '2db8f3af-70aa-4540-ab03-49e107959b5e',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '80cfecae-ef2e-437b-bb94-f0309ee3b3d2',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'a522c362-5189-4346-8947-4598b390affa',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
