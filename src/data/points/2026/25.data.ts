@@ -1749,4 +1749,156 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0027. Sandshrew
+  '4b9435d0-057a-4dd1-82af-c74b6bfb4d5a': {
+    data: {
+      id: '4b9435d0-057a-4dd1-82af-c74b6bfb4d5a',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '42a44470-6736-437f-86fe-049202943956',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0054. Psyduck
+  'ea1ebac8-9060-4861-b832-02b5303e0ea3': {
+    data: {
+      id: 'ea1ebac8-9060-4861-b832-02b5303e0ea3',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '0fee26f0-8367-4d19-a22c-dd1bbf6dc400',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0055. Golduck
+  '64000f52-dbc7-4ea5-930b-8b61d8d35134': {
+    data: {
+      id: '64000f52-dbc7-4ea5-930b-8b61d8d35134',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '5b091d78-f36d-4a2a-8069-d9bfffd0ee92',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0962. Bombirdier
+  'ea503f9a-3265-45ee-acf7-27aa0771d6c3': {
+    data: {
+      id: 'ea503f9a-3265-45ee-acf7-27aa0771d6c3',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '4c05a200-9780-4e80-93dd-607d4b6a36dc',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
