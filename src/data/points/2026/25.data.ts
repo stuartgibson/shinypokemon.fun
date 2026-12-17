@@ -1939,4 +1939,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Deathrite (@Deathrite)
+  //  0050. Diglett (Alolan)
+  '454ba509-fb81-4c66-b695-32578ff02d37': {
+    data: {
+      id: '454ba509-fb81-4c66-b695-32578ff02d37',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-17',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '2123e057-079c-42d2-b9d6-a15dfef99a51',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'b6d62454-b853-4731-a020-d810f536d7fa',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
