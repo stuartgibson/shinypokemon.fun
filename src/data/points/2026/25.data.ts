@@ -1977,4 +1977,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Sean G (@lostlemon)
+  //  0041. Zubat
+  '74886cf7-3182-4504-bb84-ef1daa4d758d': {
+    data: {
+      id: '74886cf7-3182-4504-bb84-ef1daa4d758d',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-18',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '0e59368f-37ea-44c9-bc7a-8ce047a1447f',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '7702c983-82e2-4133-b77f-720fdd1a3187',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
