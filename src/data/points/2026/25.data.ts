@@ -2053,4 +2053,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Stephanie (Reine) (@Stephanie (Reine))
+  //  0393. Piplup
+  '62d07640-bd37-4c4e-854f-dfc72f4487d6': {
+    data: {
+      id: '62d07640-bd37-4c4e-854f-dfc72f4487d6',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-18',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '39d7cd0a-6213-4de4-9d5c-a47dc583cea9',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: 'e975c325-8eca-4252-aa82-8433064775c9',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
