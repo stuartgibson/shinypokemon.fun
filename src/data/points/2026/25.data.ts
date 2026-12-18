@@ -2015,4 +2015,42 @@ export const pointsData2026_25: IPointEntities = {
       },
     },
   },
+  //  Free For All 6 Dec 2026 to 19 Dec 2026
+  //  Silent0123 (@Silent0123)
+  //  0831. Wooloo
+  '87cd2f08-8b88-4821-bad4-62352a3337f5': {
+    data: {
+      id: '87cd2f08-8b88-4821-bad4-62352a3337f5',
+      type: 'point',
+      attributes: {
+        ball: null,
+        catchDate: '2026-12-18',
+        firstCatch: false,
+        game: null,
+        method: null,
+        oldSystemPoint: false,
+        value: 1,
+      },
+      relationships: {
+        competition: {
+          data: {
+            id: '1b0b7565-19cf-4cf5-abd5-91f9e6a36101',
+            type: 'competition',
+          },
+        },
+        player: {
+          data: {
+            id: '6703130b-8728-490b-87dc-d66e097583d5',
+            type: 'player',
+          },
+        },
+        pokemon: {
+          data: {
+            id: '82296f48-2914-4e67-8538-8b9c68158cd2',
+            type: 'pokemon',
+          },
+        },
+      },
+    },
+  },
 };
