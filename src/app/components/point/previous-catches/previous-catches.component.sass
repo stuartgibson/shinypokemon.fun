@@ -1,0 +1,25 @@
+// Bootstrap's popover styles expect its own JS to show, hide and place the
+// element, so hand those jobs back to the browser's native popover.
+.popover
+  position: fixed
+  inset: 0
+  margin: auto
+  padding: 0
+
+  &:not(:popover-open)
+    display: none
+
+  // Sit beside the button that opened it. Browsers without anchor positioning
+  // keep the centred placement above.
+  @supports (position-area: bottom)
+    inset: auto
+    margin: 0.25rem 0
+    position-area: bottom span-right
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline
+
+.popover-body
+  max-height: 50vh
+  overflow-y: auto
+
+li + li
+  margin-top: 0.5rem

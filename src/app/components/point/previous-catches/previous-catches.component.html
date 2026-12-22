@@ -1,0 +1,37 @@
+@if (previousCatches(); as previous) {
+  <button
+    type="button"
+    class="btn btn-link border-0 p-0 text-decoration-none"
+    [attr.popovertarget]="popoverID()"
+    [attr.aria-label]="label()"
+    [title]="label()">
+    <span aria-hidden="true">⏪</span> {{ previous.count }}
+  </button>
+
+  <div
+    #popover
+    popover
+    class="popover"
+    role="dialog"
+    [id]="popoverID()"
+    [attr.aria-labelledby]="popoverID() + '-title'">
+    <h3 class="popover-header" [id]="popoverID() + '-title'">Previously caught in</h3>
+
+    <ul class="popover-body list-unstyled mb-0">
+      @for (datum of previous.competitions; track datum.competition.id) {
+        <li>
+          <a
+            [routerLink]="datum.competition.link"
+            (click)="popover.hidePopover()">{{ datum.competition.theme }}</a>
+          @if (datum.count > 1) {
+            <span> × {{ datum.count }}</span>
+          }
+          <sp-date-range
+            class="d-block"
+            [startDate]="datum.competition.startDate"
+            [endDate]="datum.competition.endDate" />
+        </li>
+      }
+    </ul>
+  </div>
+}
