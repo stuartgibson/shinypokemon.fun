@@ -30,7 +30,8 @@ type DatedPoint = {
 
 /**
  * For every point, the times the same player had already caught the same
- * Pokémon in the same competition year, on an earlier date.
+ * Pokémon in the same competition year. Catches on the same date count in the
+ * order they appear in the data.
  */
 export const previousCatchesViewModel = createSelector(
   Points.selectEntities,
@@ -67,13 +68,16 @@ export const previousCatchesViewModel = createSelector(
     const viewModel: PreviousCatchesViewModel = new Map();
 
     for (const group of groups.values()) {
-      for (const { point, date } of group) {
-        const previous = group.filter((other) => other.date < date);
-        if (previous.length === 0) continue;
+      // Sorting is stable, so same-date catches stay in data order
+      group.sort((a, b) => a.date.localeCompare(b.date));
 
-        viewModel.set(point.data.id, {
-          count: previous.length,
-          competitions: countByCompetition(previous, competitionEntities),
+      for (let count = 1; count < group.length; count++) {
+        viewModel.set(group[count].point.data.id, {
+          count,
+          competitions: countByCompetition(
+            group.slice(0, count),
+            competitionEntities
+          ),
         });
       }
     }

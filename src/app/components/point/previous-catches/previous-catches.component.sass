@@ -17,8 +17,11 @@
   @supports (position-area: bottom)
     inset: auto
     margin: 0.25rem 0
+    // Keep its natural width near the screen edge, so that it moves to a
+    // position with more room rather than being squashed
+    width: max-content
     position-area: bottom span-right
-    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline, bottom span-all, top span-all
 
 .popover-body
   max-height: 50vh
