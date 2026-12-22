@@ -6,12 +6,13 @@ import { Pokemon } from 'models/pokemon.model';
 import { Pokemons } from 'store/reducers';
 import { InlinePokemonComponent } from '../pokemon/inline-pokemon/inline-pokemon.component';
 import { InlinePlayerComponent } from '../player/inline-player/inline-player.component';
+import { PreviousCatchesComponent } from './previous-catches/previous-catches.component';
 
 @Component({
     selector: 'sp-point',
     templateUrl: './point.component.html',
     styleUrl: './point.component.sass',
-    imports: [InlinePlayerComponent, InlinePokemonComponent, LazyBackgroundDirective]
+    imports: [InlinePlayerComponent, InlinePokemonComponent, LazyBackgroundDirective, PreviousCatchesComponent]
 })
 export class PointComponent implements OnInit {
   readonly point = input.required<Point>();

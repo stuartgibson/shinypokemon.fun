@@ -12,8 +12,9 @@
       <dl>
         <div class="d-flex align-items-center gap-3">
           <dt>Pokémon:</dt>
-          <dd class="m-0">
+          <dd class="m-0 d-flex align-items-center gap-2">
             <sp-inline-pokemon [id]="point().pokemonID" />
+            <sp-previous-catches [point]="point()" />
           </dd>
         </div>
 

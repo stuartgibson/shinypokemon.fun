@@ -23,6 +23,7 @@ import { InlinePlayerComponent } from './player/inline-player/inline-player.comp
 import { PlayerPageComponent } from './player/player-page/player-page.component';
 import { PlayersComponent } from './player/players/players.component';
 import { PointComponent } from './point/point.component';
+import { PreviousCatchesComponent } from './point/previous-catches/previous-catches.component';
 import { InlinePokemonComponent } from './pokemon/inline-pokemon/inline-pokemon.component';
 import { PokemonComponent } from './pokemon/pokemon/pokemon.component';
 import { CurrentYearComponent } from './years/current-year/current-year.component';
@@ -55,6 +56,7 @@ export const components = [
   PointsGeneratorComponent,
   PokemonComponent,
   PokemonListGeneratorComponent,
+  PreviousCatchesComponent,
   PreviousYearsComponent,
   RulesComponent,
   PlayerPageComponent,
