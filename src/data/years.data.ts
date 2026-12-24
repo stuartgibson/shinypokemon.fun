@@ -1,4 +1,13 @@
 export const yearsData = {
+  '2027': {
+    data: {
+      type: 'year' as 'year',
+      id: '2027',
+      attributes: {
+        name: '2027',
+      },
+    },
+  },
   '2026': {
     data: {
       type: 'year' as 'year',

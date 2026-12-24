@@ -8,6 +8,7 @@ import { pointsData2023 } from './points/2023.data';
 import { pointsData2024 } from './points/2024.data';
 import { pointsData2025 } from './points/2025.data';
 import { pointsData2026 } from './points/2026.data';
+import { pointsData2027 } from './points/2027.data';
 
 export const pointsData = {
   ...pointsData2017,
@@ -20,4 +21,5 @@ export const pointsData = {
   ...pointsData2024,
   ...pointsData2025,
   ...pointsData2026,
+  ...pointsData2027,
 };

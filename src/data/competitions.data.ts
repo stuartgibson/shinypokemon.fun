@@ -9,6 +9,7 @@ import { competitionsData2023 } from './competitions/2023.data';
 import { competitionsData2024 } from './competitions/2024.data';
 import { competitionsData2025 } from './competitions/2025.data';
 import { competitionsData2026 } from './competitions/2026.data';
+import { competitionsData2027 } from './competitions/2027.data';
 
 export const competitionsData: { [id: string]: ICompetitionEntity } = {
   ...competitionsData2017,
@@ -21,4 +22,5 @@ export const competitionsData: { [id: string]: ICompetitionEntity } = {
   ...competitionsData2024,
   ...competitionsData2025,
   ...competitionsData2026,
+  ...competitionsData2027,
 };
